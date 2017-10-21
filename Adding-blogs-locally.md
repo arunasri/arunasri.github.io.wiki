@@ -22,3 +22,5 @@ jekyll serve
 
 ![verify blog](https://www.evernote.com/l/APwot-0WQ0RI0pDVr4dRQWOTHWcDU_HWbdYB/image.png)
 
+### change post title
+![changing title](https://www.evernote.com/l/APzqchApb21INYEw5KCKj1aSO4ZDRLSA_Y8B/image.png)
