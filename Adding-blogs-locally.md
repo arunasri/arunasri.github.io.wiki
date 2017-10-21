@@ -24,3 +24,14 @@ jekyll serve
 
 ### change post title
 ![changing title](https://www.evernote.com/l/APzqchApb21INYEw5KCKj1aSO4ZDRLSA_Y8B/image.png)
+
+### publish new blog
+```sh
+git add _posts/2016-07-14-taking-screenshots.md
+git commit -m "adding selenium sceenshot blog"
+git push origin master
+```
+> wait for few minutes to update the blog. go http://arunasri.github.io/blog.html
+![publish blog](https://www.evernote.com/l/APxeJa2d9oRI6baRWJNd5bRydfvIgUDAqREB/image.png)
+
+
